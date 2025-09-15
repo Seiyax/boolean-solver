@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Boolean Expression Solver</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Boolean Expression Solver</h1>
+
+    <label for="expr" class="label">Paste expression</label>
+    <input id="expr" type="text"
+      value="" />
+
+    <div class="controls">
+      <button id="run">Solve</button>
+      <button id="step" class="secondary">Next step</button>
+      <!-- <button id="reset" class="secondary">Reset</button>
+      <button id="copy" class="secondary">Copy steps</button> -->
+    </div>
+
+
+    <section class="output">
+      <h3>Steps</h3>
+      <div id="stepsDisplay" class="steps">no steps yet</div>
+    </section>
+
+    <div id="final" class="final"></div>
+    <div id="err" class="error"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
